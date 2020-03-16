@@ -58,6 +58,6 @@ loggerUsageCheck.enabled = false
 licenseHeaders.enabled = false
 ```
 
-Check this example https://github.com/hosuaby/lets-write-elastic-search-plugin/blob/master/null-plugin/build.gradle
+Check the full example of [build.gradle](https://github.com/hosuaby/lets-write-elastic-search-plugin/blob/master/null-plugin/build.gradle).
 
 # Plugin abstract class
