@@ -61,3 +61,15 @@ licenseHeaders.enabled = false
 Check the full example of [build.gradle](https://github.com/hosuaby/lets-write-elastic-search-plugin/blob/master/null-plugin/build.gradle).
 
 # Plugin abstract class
+
+The entry point of Elasticsearch plugin is a class extending `org.elasticsearch.plugins.Plugin`:
+
+```java
+package io.hosuaby.elasticsearch;
+
+import org.elasticsearch.plugins.Plugin;
+
+public class MyPlugin extends Plugin {
+}
+
+```
