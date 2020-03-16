@@ -42,9 +42,9 @@ noticeFile = rootProject.file('NOTICE')
 
 // Configure esplugin
 esplugin {
-    name 'null-plugin'
-    description 'The minimal working plugin for Elasticsearch'
-    classname 'io.hosuaby.elasticsearch.NullPlugin'
+    name 'my-plugin'
+    description 'My plugin for Elasticsearch'
+    classname 'io.hosuaby.elasticsearch.MyPlugin'
 }
 
 // TODO: enable tests when you have them
