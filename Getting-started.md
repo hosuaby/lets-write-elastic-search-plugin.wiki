@@ -73,3 +73,9 @@ public class MyPlugin extends Plugin {
 }
 
 ```
+
+This class is referenced from closure `esplugin` of our `build.gradle`. You plugin may implement several interfaces that defines what exactly this plugin offers. The most commonly used intefaces are:
+
+* `ActionPlugin` - allows to create new REST endpoints, that will be exposed from Elasticsearch.
+* `AnalysisPlugin` - allows to add new char filters, tokenizers and token filters.
+* `SearchPlugin` - allows to enrich the search API of Elasticsearch, to add new scoring function, new aggregations, etc.
