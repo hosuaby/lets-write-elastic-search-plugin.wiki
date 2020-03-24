@@ -79,3 +79,4 @@ This class is referenced from closure `esplugin` of our `build.gradle`. You plug
 * `ActionPlugin` - allows to create new REST endpoints, that will be exposed from Elasticsearch.
 * `AnalysisPlugin` - allows to add new char filters, tokenizers and token filters.
 * `SearchPlugin` - allows to enrich the search API of Elasticsearch, to add new scoring function, new aggregations, etc.
+* ``
